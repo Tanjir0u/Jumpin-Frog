@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://c25ad8cb33inl"]
+
+[ext_resource type="Script" uid="uid://7gunswtxpcsp" path="res://scenes/level_3.gd" id="1_yesqi"]
+[ext_resource type="Texture2D" uid="uid://ob7ixef04gcy" path="res://R.png" id="2_qyetb"]
+
+[node name="TheEnd" type="Node"]
+script = ExtResource("1_yesqi")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_qyetb")
